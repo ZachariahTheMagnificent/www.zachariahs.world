@@ -175,6 +175,8 @@ main {
     }
 
     section {
+      max-width: min(90vw, 43rem);
+
       h4 {
         text-align: center;
         margin-bottom: 0.7rem;
@@ -182,12 +184,26 @@ main {
 
       p {
         margin: 0;
-        max-width: min(90vw, 43rem);
         text-align: center;
       }
 
       p + p {
         margin-top: 0.5rem;
+      }
+
+      ul {
+        padding: 0;
+        margin: 2.3rem auto auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 0.2rem;
+        list-style-type: none;
+
+        li {
+          text-align: center;
+        }
       }
     }
 
